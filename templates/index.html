@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ page_title }} | Modern Flask Site</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav">
+            <a href="{{ url_for('home') }}" class="brand">ModernSite</a>
+            <nav>
+                <a href="{{ url_for('home') }}" class="active">Home</a>
+                <a href="{{ url_for('about') }}">About</a>
+                <a href="{{ url_for('contact') }}">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-content">
+                <div>
+                    <span class="eyebrow">Clean. Modern. Minimal.</span>
+                    <h1>Welcome to your Flask website</h1>
+                    <p class="lead">
+                        A simple multi-page site with a polished layout, responsive design,
+                        and a modern visual style.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="{{ url_for('about') }}" class="btn btn-primary">Learn More</a>
+                        <a href="{{ url_for('contact') }}" class="btn btn-secondary">Get in Touch</a>
+                    </div>
+                </div>
+                <div class="card feature-card">
+                    <h2>Why this project?</h2>
+                    <ul class="feature-list">
+                        <li>Built with Flask</li>
+                        <li>Responsive modern UI</li>
+                        <li>Simple, clean structure</li>
+                        <li>Ready to run locally</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container grid-three">
+                <div class="info-card">
+                    <h3>Fast Setup</h3>
+                    <p>Get started quickly with a minimal structure that is easy to expand.</p>
+                </div>
+                <div class="info-card">
+                    <h3>Elegant Design</h3>
+                    <p>Modern colors, spacing, and typography for a polished presentation.</p>
+                </div>
+                <div class="info-card">
+                    <h3>Easy Navigation</h3>
+                    <p>Dedicated Home, About, and Contact pages connected with a consistent layout.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 ModernSite. Built with Flask.</p>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ page_title }} | Modern Flask Site</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav">
+            <a href="{{ url_for('home') }}" class="brand">ModernSite</a>
+            <nav>
+                <a href="{{ url_for('home') }}">Home</a>
+                <a href="{{ url_for('about') }}" class="active">About</a>
+                <a href="{{ url_for('contact') }}">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="page-main">
+        <section class="page-hero">
+            <div class="container">
+                <span class="eyebrow">About Us</span>
+                <h1>Built for simplicity and style</h1>
+                <p class="lead narrow">
+                    This Flask project demonstrates a clean foundation for a modern website,
+                    with thoughtfully designed pages and reusable styling.
+                </p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container split-layout">
+                <div class="card">
+                    <h2>Our Mission</h2>
+                    <p>
+                        We believe web projects should be easy to launch, easy to understand,
+                        and visually appealing from the start. This starter site focuses on
+                        clear structure and a refined user experience.
+                    </p>
+                </div>
+                <div class="card">
+                    <h2>What You Get</h2>
+                    <p>
+                        A ready-to-run Flask application with multiple routes, responsive templates,
+                        and a cohesive design system that you can adapt for personal, portfolio,
+                        or business use.
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 ModernSite. Built with Flask.</p>
+        </div>
+    </footer>
+</body>
+</html>
